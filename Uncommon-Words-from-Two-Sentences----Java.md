@@ -34,7 +34,9 @@ public class Solution {
      * @param B: Sentence B
      * @return: Uncommon Words from Two Sentences
      */
-    public String[] uncommonFromSentences(String A, String B) {
+    
+
+public String[] uncommonFromSentences(String A, String B) {
         // Write your code here.
         String[] a = A.split(" ");
         String[] b = B.split(" ");
