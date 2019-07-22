@@ -1,4 +1,4 @@
-# Uncommon Words from Two Sentences -- Java
+## Problem Description:
 
 We are given two sentences A and B. (A sentence is a string of space separated words. Each word consists only of lowercase letters.)
 
